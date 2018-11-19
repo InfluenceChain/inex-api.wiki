@@ -1,14 +1,14 @@
 #### 2、API Reference 
 
-|[POST /api_v2/mCreateOrder](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2mcreateorder)     | 创建委托               |
+| 接口 | 说明 |
 | ---------------------------- | ---------------------- |
+|[POST /api_v2/mCreateOrder](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2mcreateorder)     | 创建委托               |
 | [POST /api_v2/mCancelOrder](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2mcancelorder)    | 撤销一个订单           |
 | [POST /api_v2/mCancelOrderAll](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail) | 撤销当前委托订单       |
 | [POST /api_v2/mOrderDetail](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail)    | 查询一个订单详情       |
 | [POST /api_v2/mOrderList](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderlist)      | 查询当前委托           |
 | [POST /api_v2/mAssets](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail)         | 查询当前用户的所有账户 |
 | [POST /api_v2/mAsset](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail)          | 查询指定账户的余额     |
-
 #### 创建委托
 
 #### POST /api_v2/mCreateOrder
