@@ -9,6 +9,15 @@
 | [POST /api_v2/mOrderList](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderlist)      | 查询当前委托           |
 | [POST /api_v2/mAssets](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail)         | 查询当前用户的所有账户 |
 | [POST /api_v2/mAsset](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail)          | 查询指定账户的余额     |
+| [GET /api_v2/mQuotation](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mquotation)       | 查询牌价               |
+| [GET /api_v2/mDepth](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mdepth)           | 查询深度               |
+| [GET /api_v2/mOrderBook](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2morderbook)       | 查询交易历史           |
+| [GET /api_v2/mAllQuotation](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mallquotation)    | 查询所有牌价           |
+| [GET /api_v2/mKline](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mkline)           | 查询K线                |
+| [GET /api_v2/mCoin](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mcoin)            | 查询币                 |
+| [GET /api_v2/mPair](https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mpair)            | 查询交易对             |
+
+
 #### 创建委托
 
 #### POST /api_v2/mCreateOrder
