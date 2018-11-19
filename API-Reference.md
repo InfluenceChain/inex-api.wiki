@@ -398,3 +398,270 @@ Reponse:
         }]
     }
 ```
+#### 查看牌价  API 
+
+##### GET /api_v2/mQuotation
+
+##### 请求参数
+
+| 参数名称 | 是否必须 | 类型   | 描述     |
+| -------- | -------- | ------ | -------- |
+| pair_id  | true     | string | 交易对ID |
+
+#### 响应数据（data部分）:
+
+| 参数名称   | 是否必须 | 数据类型 | 描述             |
+| ---------- | -------- | -------- | ---------------- |
+| id         | true     | string   | 交易对ID         |
+| created_at | true     | string   | 时间戳           |
+| last_price | true     | string   | 最新成交价       |
+| high       | true     | string   | 24小时最高成交价 |
+| low        | true     | string   | 24小时最低成交价 |
+| pair_name  | true     | string   | 交易对名字       |
+| volume     | true     | string   | 24小时成交量     |
+
+#### 请求响应例子:
+
+```
+Reponse:
+    {
+        "status": "1",
+        "msg": "",
+        "data": {
+                "id": "3",
+                "created_at": "1526470078",
+                "last_price": "2.6857",
+                "high": "2.6858",
+                "low": "2.6857",
+                "pair_name": "ETH_INC",
+                "volume": "201.00000000"
+        }
+    }
+```
+
+
+
+#### 查看深度  API 
+
+##### GET /api_v2/mDepth
+
+##### 请求参数
+
+| 参数名称 | 是否必须 | 类型   | 描述     |
+| -------- | -------- | ------ | -------- |
+| pair_id  | true     | string | 交易对ID |
+
+#### 响应数据（data部分,二维数组）:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述         |
+| -------- | -------- | -------- | ------------ |
+| price    | true     | string   | 委托价       |
+| volume   | true     | string   | 数量(非累加) |
+
+#### 请求响应例子:
+
+```
+Reponse:
+    {
+        "status": "1",
+        "msg": "",
+        "data":[{
+                "price": "0.01400000",
+                "amount": "10242.6474"
+            },
+            {
+                "price": "0.01356200",
+                "amount": "2356"
+            }]
+    }
+```
+
+
+
+#### 查看所有牌照  API 
+
+##### GET /api_v2/mQuotationAll
+
+##### 请求参数
+
+| 参数名称 | 是否必须 | 类型 | 描述 |
+| -------- | -------- | ---- | ---- |
+|          |          |      |      |
+
+#### 响应数据（data部分）:
+
+| 参数名称   | 是否必须 | 数据类型 | 描述             |
+| ---------- | -------- | -------- | ---------------- |
+| id         | true     | string   | 交易对ID         |
+| created_at | true     | string   | 时间戳           |
+| last_price | true     | string   | 最新成交价       |
+| high       | true     | string   | 24小时最高成交价 |
+| low        | true     | string   | 24小时最低成交价 |
+| pair_name  | true     | string   | 交易对名字       |
+| volume     | true     | string   | 24小时成交量     |
+
+#### 请求响应例子:
+
+```
+Reponse:
+    {
+        "status": "1",
+        "msg": "",
+        "data":[{
+            "pair_name": "MANA_BTC",
+            "id": "33",
+            "created_at": "1542168103",
+            "last_price": "0.00001432",
+            "high": "1.54E-5",
+            "low": "0.00001430",
+            "volume": "2522094.40050000"
+        },
+        {
+            "pair_name": "MANA_ETH",
+            "id": "32",
+            "created_at": "1542168069",
+            "last_price": "0.00047837",
+            "high": "0.00052",
+            "low": "0.000473",
+            "volume": "2137502.73550000"
+        }]
+    }
+```
+
+
+
+#### 查看K线  API 
+
+##### GET /api_v2/mKline
+
+##### 请求参数
+
+| 参数名称 | 是否必须 | 类型   | 描述                                                         |
+| -------- | -------- | ------ | ------------------------------------------------------------ |
+| pair_id  | true     | string | 交易对ID                                                     |
+| time     | true     | string | 时间段1m, 5m, 15m, 30m; 1h, 2h, 4h, 6h, 12h; 1d, 7d (m 代表分钟; h 代表小时; d 代表天) |
+
+#### 响应数据（data部分）:
+
+| 参数名称   | 是否必须 | 数据类型 | 描述         |
+| ---------- | -------- | -------- | ------------ |
+| last_price | true     | string   | 最新价格     |
+| open_price | true     | string   | 开盘价格     |
+| low        | true     | string   | 最低成交价   |
+| high       | true     | string   | 最高成交价   |
+| volume     | true     | string   | 24小时成交量 |
+| start_time | true     | string   | 开始时间     |
+
+#### 请求响应例子:
+
+```
+Reponse:
+    {
+        "status": "1",
+        "msg": "",
+        "data":[{
+            "last_price": "0.01461489",
+            "open_price": "0.01461489",
+            "low": "0.01461489",
+            "high": "0.01461489",
+            "volume": "6052",
+            "start_time": "1542609000"
+        },
+        {
+            "last_price": "0.01456317",
+            "open_price": "0.01524813",
+            "low": "0.01456317",
+            "high": "0.01524813",
+            "volume": "16490.00000000",
+            "start_time": "1542608700"
+        }]
+    }
+```
+
+
+
+#### 查看所有币种  API 
+
+##### GET /api_v2/mCoin
+
+##### 请求参数
+
+| 参数名称 | 是否必须 | 类型 | 描述 |
+| -------- | -------- | ---- | ---- |
+|          |          |      |      |
+
+#### 响应数据（data部分）:
+
+| 参数名称  | 是否必须 | 数据类型 | 描述   |
+| --------- | -------- | -------- | ------ |
+| coin_id   | true     | string   | 币ID   |
+| coin_code | true     | string   | 币名称 |
+
+#### 请求响应例子:
+
+```
+Reponse:
+    {
+        "status": "1",
+        "msg": "",
+        "data":[{
+            "coin_id": "18",
+            "coin_code": "MANA",
+            "status": "1"
+        },
+        {
+            "coin_id": "17",
+            "coin_code": "GXC",
+            "status": "1"
+        }]
+    }
+```
+
+
+
+#### 查看所有币种  API 
+
+##### GET /api_v2/mPair
+
+##### 请求参数
+
+| 参数名称 | 是否必须 | 类型 | 描述 |
+| -------- | -------- | ---- | ---- |
+|          |          |      |      |
+
+#### 响应数据（data部分）:
+
+| 参数名称       | 是否必须 | 数据类型 | 描述         |
+| -------------- | -------- | -------- | ------------ |
+| id             | true     | string   | 交易对ID     |
+| pair_name      | true     | string   | 交易对名     |
+| is_trade       | true     | string   | 是否可以交易 |
+| price_decimal  | true     | string   | 价格小数位   |
+| amount_decimal | true     | string   | 数量小数位   |
+| status         | true     | string   | 状态         |
+
+#### 请求响应例子:
+
+```
+Reponse:
+    {
+        "status": "1",
+        "msg": "",
+        "data":[{
+            "id": "33",
+            "pair_name": "MANA_BTC",
+            "is_trade": "1",
+            "price_decimal": "8",
+            "amount_decimal": "4",
+            "status": "2"
+        },
+        {
+            "id": "32",
+            "pair_name": "MANA_ETH",
+            "is_trade": "1",
+            "price_decimal": "8",
+            "amount_decimal": "4",
+            "status": "2"
+        }]
+    }
+```
