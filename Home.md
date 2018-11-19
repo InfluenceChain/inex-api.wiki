@@ -55,11 +55,11 @@ Inex API接口协议中包含字段nonce_str，主要保证签名不可预测，
 
 #### 2、API Reference 
 
-| POST /api_v2/mCreateOrder    | 创建委托               |
+|[POST /api_v2/mCreateOrder](https://github.com/InfluenceChain/inex-api/wiki/_new#post-api_v2mcreateorder)     | 创建委托               |
 | ---------------------------- | ---------------------- |
-| POST /api_v2/mCancelOrder    | 撤销一个订单           |
-| POST /api_v2/mCancelOrderAll | 撤销当前委托订单       |
-| POST /api_v2/mOrderDetail    | 查询一个订单详情       |
-| POST /api_v2/mOrderList      | 查询当前委托           |
-| POST /api_v2/mAssets         | 查询当前用户的所有账户 |
-| POST /api_v2/mAsset          | 查询指定账户的余额     |
+| [POST /api_v2/mCancelOrder](https://github.com/InfluenceChain/inex-api/wiki/_new#post-api_v2mcancelorder)    | 撤销一个订单           |
+| [POST /api_v2/mCancelOrderAll](https://github.com/InfluenceChain/inex-api/wiki/_new#post-api_v2morderdetail) | 撤销当前委托订单       |
+| [POST /api_v2/mOrderDetail](https://github.com/InfluenceChain/inex-api/wiki/_new#post-api_v2morderdetail)    | 查询一个订单详情       |
+| [POST /api_v2/mOrderList](https://github.com/InfluenceChain/inex-api/wiki/_new#post-api_v2morderlist)      | 查询当前委托           |
+| [POST /api_v2/mAssets](https://github.com/InfluenceChain/inex-api/wiki/_new#post-api_v2morderdetail)         | 查询当前用户的所有账户 |
+| [POST /api_v2/mAsset](https://github.com/InfluenceChain/inex-api/wiki/_new#post-api_v2morderdetail)          | 查询指定账户的余额     |
