@@ -537,7 +537,52 @@ Reponse:
     }
 ```
 
+#### 查看交易历史  API 
 
+##### GET /api_v2/mOrderBook
+
+##### 请求参数
+
+| 参数名称 | 是否必须 | 类型   | 描述     |
+| -------- | -------- | ------ | -------- |
+| pair_id  | true     | string | 交易对ID |
+
+#### 响应数据（data部分）:
+
+| 参数名称   | 是否必须 | 数据类型 | 描述                     |
+| ---------- | -------- | -------- | ------------------------ |
+| type       | true     | string   | 交易方向(1:买入，2:卖出) |
+| pair_id    | true     | string   | 交易对ID                 |
+| price      | true     | string   | 成交价格                 |
+| volume     | true     | string   | 成交量                   |
+| turnover   | true     | string   | 成交额                   |
+| created_at | true     | string   | 创建时间戳               |
+
+#### 请求响应例子:
+
+```
+Reponse:
+    {
+        "status": "1",
+        "msg": "",
+        "data":[{
+            "type": "1",
+            "pair_id": "28",
+            "price": "1.00000000",
+            "volume": "2",
+            "turnover": "2",
+            "created_at": "1542357731"
+        },
+        {
+            "type": "1",
+            "pair_id": "28",
+            "price": "1.00000000",
+            "volume": "1",
+            "turnover": "1",
+            "created_at": "1542357601"
+        }]
+    }
+```
 
 #### 查看K线  API 
 
