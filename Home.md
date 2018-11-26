@@ -43,7 +43,7 @@ stringA="api_key=379167147529601024&pair_id=12&nonce_str=ibuaiVcKdpRxkhJA";
 
 stringSignTemp=stringA+"&key=JBWTupkTxoxeE1xGH58k9AWRAE3EDbST" //注：key为密钥secret_key
 
-sign=strtoupper(hash_hmac('sha256', stringSignTemp, secretKey)) //注：HMAC-SHA256签名方式
+sign=strtoupper(hash_hmac('sha256', stringSignTemp, key)) //注：HMAC-SHA256签名方式
 
 最终得到最终发送的数据：
 
